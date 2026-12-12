@@ -1,0 +1,6 @@
+
+> trpo-14@1.0.0 benchmark
+> node scripts/benchmark.js
+
+{"scenario":"filter_1000","iterations":1,"inputSize":1000,"resultSize":1000,"before":{"durationMs":1.363,"filterCalls":2},"after":{"durationMs":0.612,"filterCalls":1}}
+{"scenario":"rapid_filter_switch","iterations":50,"inputSize":1000,"resultSize":272,"before":{"durationMs":45.989,"filterCalls":100},"after":{"durationMs":22.757,"filterCalls":50}}
